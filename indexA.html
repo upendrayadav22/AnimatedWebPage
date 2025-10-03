@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Web Page</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+
+    body{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(-45deg, #e5d1d2, #fad0c4, #fad0c4, #fbc2eb);
+      background-size:400% 400%;
+      animation: gradient 12s ease infinite;
+      color:#fff;
+      text-align:center;
+    }
+
+    @keyframes gradient {
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+
+    h1{
+      font-size:3rem;
+      margin-bottom:20px;
+      animation: fadeInDown 2s ease;
+    }
+
+    p{
+      font-size:1.2rem;
+      max-width:600px;
+      animation: fadeInUp 2s ease;
+    }
+
+    @keyframes fadeInDown{
+      from{opacity:0; transform:translateY(-50px);}
+      to{opacity:1; transform:translateY(0);}
+    }
+    @keyframes fadeInUp{
+      from{opacity:0; transform:translateY(50px);}
+      to{opacity:1; transform:translateY(0);}
+    }
+
+    .btn{
+      margin-top:30px;
+      padding:14px 28px;
+      background:#fff;
+      color:#ff4b5c;
+      font-size:1rem;
+      font-weight:bold;
+      border:none;
+      border-radius:50px;
+      cursor:pointer;
+      transition:0.4s;
+      box-shadow:0 6px 20px rgba(0,0,0,0.2);
+    }
+    .btn:hover{
+      transform:scale(1.1);
+      background:#ff4b5c;
+      color:#fff;
+    }
+
+    /* Animated cards */
+    .cards{
+      margin-top:60px;
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+      justify-content:center;
+      animation: fadeInUp 2.5s ease;
+    }
+    .card{
+      background:rgba(239, 184, 184, 0.1);
+      padding:20px;
+      border-radius:15px;
+      width:200px;
+      height:150px;
+      backdrop-filter:blur(10px);
+      transition:0.4s;
+      cursor:pointer;
+      box-shadow:0 8px 30px rgba(0,0,0,0.2);
+    }
+    .card:hover{
+      transform:translateY(-10px) scale(1.05);
+      background:rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h1>✨ Welcome to My Animated Page ✨</h1>
+  <p>This page is built with HTML, CSS and animations to make it look modern, smooth and interactive by UPENDRA.</p>
+  <button class="btn">Get Started</button>
+
+  <div class="cards">
+    <div class="card">🚀 Fast</div>
+    <div class="card">🎨 Stylish</div>
+    <div class="card">⚡ Animated</div>
+    <div class="card">🌈 Modern</div>
+  </div>
+</body>
+</html>
